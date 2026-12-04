@@ -1,0 +1,1 @@
+Pack de cinco wallpapers selecionados para CleanYourTV. Inclui imagens panorâmicas e uma imagem vertical para quem quiser usar como fundo adicional. Consulte o CREDITS.md do repositório para atribuição e direitos das imagens.
