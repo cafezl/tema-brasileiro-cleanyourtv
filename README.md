@@ -3,9 +3,11 @@
 <p align="center"><strong>Home em português brasileiro para CleanYourTV, feita a partir da personalização do UniTV V11 Cast do Cafezl.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/cafezl/tema-brasileiro-cleanyourtv/releases/latest/download/Tema-Brasileiro-CleanYourTV-v1.0.0.zip">⬇️ BAIXAR O TEMA (.ZIP)</a> ·
-  <a href="https://github.com/cafezl/tema-brasileiro-cleanyourtv/releases/latest/download/Pack-Wallpapers-Brasileiro-v1.0.0.zip">🖼️ BAIXAR O PACK DE WALLPAPERS (.ZIP)</a>
+  <a href="https://github.com/cafezl/tema-brasileiro-cleanyourtv/releases/latest/download/Tema-Brasileiro-CleanYourTV-v1.1.0.zip">⬇️ BAIXAR O TEMA (.ZIP)</a> ·
+  <a href="https://github.com/cafezl/tema-brasileiro-cleanyourtv/releases/latest/download/Pack-Wallpapers-Brasileiro-v1.1.0.zip">🖼️ BAIXAR O PACK DE WALLPAPERS (.ZIP)</a>
 </p>
+
+<p align="center"><strong>Pack v1.1.0: 33 imagens JPG em 16:9. As três imagens verticais escolhidas da pasta Downloads foram giradas para paisagem e adaptadas a 1920×1080.</strong></p>
 
 <p align="center"><img src="assets/wallpaper-da-pasta-downloads.jpg" alt="Wallpaper usado como capa do tema" width="720"></p>
 
